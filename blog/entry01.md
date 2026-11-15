@@ -11,12 +11,21 @@ For my project itsself, I have decided to make a 1v1 tennis game where its vise 
 
 The links I intially used to tinker with [Three.js](https://threejs.org/) and [Q5play](https://q5play.org/learn/) helped me with the intial download and also make me realize that it wasnt fit for me. ][Phaser](https://phaser.io/) is the final tool that I decided to settle with and tinkered with it in my [learning log](../../tool/learning-log.md). 
 
-## Engineering Deisgn Process
+## Engineering Design Process
 
-
+My Enginnering Design Process right now is that I am tinkering with my chosen tool phaser, my next step is to continue exploring my tool phaser and what it can do until I can make my game after learning what is needed with the basic designs and javascript codes. 
 
 ## Skills
 
+Two major skills that I have learned during this process was how to learn and organizations.
+
+#### How to learn
+
+How to learn was a important skill that I continue to build on when writing my blog and choosing my tools on my project, after changing tools, installing them, and learning to tinker with them little by little, I continue to learn on my own and be able to know how to learn in a way that would benefit me instead of just doing it. 
+
+#### Organization
+
+Organization is really important in this process especially in my learning log because intially having to choose and figure out what tools I wanted to use, I had to organize them and how I tinkered with them in my learning log. Organization in this context is really important to help me keep track of what I learned and what I could do with what I learned so its easy to manage the tool. 
 
 [Next](entry02.md)
 
