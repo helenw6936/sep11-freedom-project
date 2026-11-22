@@ -47,6 +47,30 @@
 * next week: how can i incorporate three.js into phaser
     * finish last 10 min and start on the next video
 
+### 11/16/26
+* Physics sprite & Animations
+    * https://docs.phaser.io/phaser/getting-started/making-your-first-phaser-game  & https://docs.phaser.io/ 
+    * added sprites
+        * player can be set as a sprite with name
+        * Which section should the player sprites be located in?
+        * How can i add image as sprites? 
+        * What does naming the sprite do?
+        * https://youtu.be/m_UToxF1vTY?si=R4J_Ob_56sp6K1qE 
+
+    * Animations
+        * adding repeat -1 sets into a loop
+        * framnumber to where the animation start and ends
+        * https://youtu.be/ovMYA2_W6QE?si=8BBPGdcZkQ_V0-6y
+    * -> controlling players with keyboard
+        * update loop right, left, up, and down
+        * https://youtu.be/7NZ84qQqMog?si=9JKUPVmhFOnMWkiR 
+    * Next: jump and startdust
+    * Finish controlling players with keyboard tutorial
+    * Find another one since making changes to it is confusing
+
+
+
+
 
 <!-- 
 * Links you used today (websites, videos, etc)
