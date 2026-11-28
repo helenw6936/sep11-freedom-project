@@ -68,9 +68,25 @@
     * Finish controlling players with keyboard tutorial
     * Find another one since making changes to it is confusing
 
+### 11/25/2026
 
-
-
+    * Finsihed controlling players with keyboard tutorial
+    * Found another to help: 
+        * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
+        * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
+    * Stardust
+        * gives the game a purpose
+        * allows players to collect stars as part of the objective
+    * SCORE!! (important to keep tennis game score)
+        * https://youtu.be/iDUlXSnk_-g?si=wu7sQfR6wehtqRWM (fairly simple)
+        * Can there be two scores at once?
+        * How to make two scores at once? 
+        * https://youtu.be/FtzxZF_Gjjg?si=hfFJZywE9GHl6uDo
+        * What is high score?
+    * Next: Geometry & game object 
+        * https://docs.phaser.io/phaser/concepts/gameobjects
+        * https://docs.phaser.io/phaser/concepts/geometry
+        * What is game object?
 
 <!-- 
 * Links you used today (websites, videos, etc)

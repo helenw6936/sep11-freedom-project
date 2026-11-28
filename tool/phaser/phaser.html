@@ -78,6 +78,28 @@ if (cursors.up.isDown && player.body.touching.down)
     player.setVelocityY(-330);
 }
 
+bombs = this.physics.add.group({
+    key: 'bombs',
+    repeat: 11,
+    setXY: { x: 12, y: 0, stepX: 70 }
+});
+
+bombs.children.iterate(function (child) {
+
+    child.setBounceY(Phaser.Math.FloatBetween(0.4, 0.8));
+
+});
+
+var score = 0;
+var scoreText;
+scoreText = this.add.text(6, 6, 'score: 50', { fontSize: '32px', fill: '#000' });
+function collectStar (player, bombs)
+{
+    bombs.disableBody(true, true);
+
+    score += 15;
+    scoreText.setText('Score: ' + score);
+}
     </script>
   </body>
 </html>
