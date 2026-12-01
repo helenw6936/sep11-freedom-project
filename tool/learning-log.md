@@ -67,8 +67,7 @@
     * Find another one since making changes to it is confusing
 
 ### 11/25/2026
-
-    * Finished controlling players with keyboard tutorial
+* Finished controlling players with keyboard tutorial
     * Found another to help: 
         * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
         * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
