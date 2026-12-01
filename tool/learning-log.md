@@ -17,8 +17,6 @@
     * can I move the camera angle instead of the object?
     * can the angle move according to the mouse?
 *  https://www.youtube.com/watch?v=uzkedMF-l4Q&list=PLbu98QxRH81KkLTN00OXhD8Y-pRVgTCnM
-*  
-* 
 
 * q5play
 * https://q5play.org/learn/ (web editor, no installation)
@@ -70,7 +68,7 @@
 
 ### 11/25/2026
 
-    * Finsihed controlling players with keyboard tutorial
+    * Finished controlling players with keyboard tutorial
     * Found another to help: 
         * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
         * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
