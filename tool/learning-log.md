@@ -70,7 +70,7 @@
 
 ### 11/25/2026
 
-    * Finsihed controlling players with keyboard tutorial
+    * Finished controlling players with keyboard tutorial
     * Found another to help: 
         * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
         * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
@@ -86,7 +86,27 @@
     * Next: Geometry & game object 
         * https://docs.phaser.io/phaser/concepts/gameobjects
         * https://docs.phaser.io/phaser/concepts/geometry
-        * What is game object?
+        * What is game object? 
+
+### 11/30/2026
+
+    * Game object 
+        * (already existing sprites)
+        * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
+        * add to scene : add sprite to override
+        * removed from scene : removes sprite to override
+        * both are handlers (a placeholder name for a function that is writen that will automatically run whenever that specific event happens.)
+    * Geometry
+        * does everything have to start with circles?
+        * can I make other shapes?
+        * is geometry a different category from creating shapes?
+        * how to merge geometry and shapes!!
+        * https://phaser.io/packs/geometry
+        * x y, radius
+        * useful features: points along, crossings & overlaps, transforms, constant-speed curve
+    * Next: learn about textures and code something with game object and geometry 
+
+
 
 <!-- 
 * Links you used today (websites, videos, etc)
