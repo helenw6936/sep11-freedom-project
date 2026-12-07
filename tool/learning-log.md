@@ -105,7 +105,9 @@
         * useful features: points along, crossings & overlaps, transforms, constant-speed curve
     * Next: learn about textures and code something with game object and geometry 
 
+### 12/7/2026
 
+    * Hitbox
 
 <!-- 
 * Links you used today (websites, videos, etc)
