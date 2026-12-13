@@ -67,7 +67,6 @@
     * Find another one since making changes to it is confusing
 
 ### 11/25/2026
-
     * Finished controlling players with keyboard tutorial
     * Finished controlling players with keyboard tutorial
     * Found another to help: 
@@ -88,7 +87,6 @@
         * What is game object? 
 
 ### 11/30/2026
-
     * Game object 
         * (already existing sprites)
         * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
@@ -106,7 +104,6 @@
     * Next: learn about textures and code something with game object and geometry 
 
 ### 12/7/2026
-
     * Hitbox
 
 <!-- 
