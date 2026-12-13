@@ -4,8 +4,6 @@
 
 ## Project: **Tennis game where balls play with players heads instead**
 
----
-
 ### 10/21/26:
 * Three.js
 * https://threejs.org/ 
@@ -87,21 +85,21 @@
         * What is game object? 
 
 ### 11/30/2026
-    * Game object 
-        * (already existing sprites)
-        * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
-        * add to scene : add sprite to override
-        * removed from scene : removes sprite to override
-        * both are handlers (a placeholder name for a function that is writen that will automatically run whenever that specific event happens.)
-    * Geometry
-        * does everything have to start with circles?
-        * can I make other shapes?
-        * is geometry a different category from creating shapes?
-        * how to merge geometry and shapes!!
-        * https://phaser.io/packs/geometry
-        * x y, radius
-        * useful features: points along, crossings & overlaps, transforms, constant-speed curve
-    * Next: learn about textures and code something with game object and geometry 
+* Game object
+  * (already existing sprites)
+  * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
+  * add to scene : add sprite to override
+  * removed from scene : removes sprite to override
+  * both are handlers (a placeholder name for a function that is writen that will automatically run whenever that specific event happens.)
+* Geometry
+  * does everything have to start with circles?
+  * can I make other shapes?
+  * is geometry a different category from creating shapes?
+  * how to merge geometry and shapes!!
+  * https://phaser.io/packs/geometry
+  * x y, radius
+  * useful features: points along, crossings & overlaps, transforms, constant-speed curve
+* Next: learn about textures and code something with game object and geometry 
 
 ### 12/7/2026
     * Hitbox
