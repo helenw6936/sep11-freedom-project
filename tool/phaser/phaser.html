@@ -39,7 +39,17 @@ function create ()
 function update ()
 {
 }
+var score = 0;
+var scoreText;
+scoreText = this.add.text(6, 6, 'score: 50', { fontSize: '32px', fill: '#000' });
+function collectStar (player, bombs)
+{
+    bombs.disableBody(true, true);
 
+    score += 15;
+    scoreText.setText('Score: ' + score);
+}
+      
 player = this.physics.add.sprite(100, 450, 'guy');
 
 player.setBounce(0.2);
@@ -89,17 +99,6 @@ bombs.children.iterate(function (child) {
     child.setBounceY(Phaser.Math.FloatBetween(0.4, 0.8));
 
 });
-
-var score = 0;
-var scoreText;
-scoreText = this.add.text(6, 6, 'score: 50', { fontSize: '32px', fill: '#000' });
-function collectStar (player, bombs)
-{
-    bombs.disableBody(true, true);
-
-    score += 15;
-    scoreText.setText('Score: ' + score);
-}
     </script>
   </body>
 </html>
