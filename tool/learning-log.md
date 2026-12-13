@@ -103,6 +103,9 @@
 
 ### 12/7/2026
 * Hitbox
+   * what is hitbox? interactive hit area
+   * how is it useful? tennis racket in contact with the ball
+   * https://phaser.io/oss/examples/v4.3.0/physics/arcade/view/circular-vs-trimmed-box-hitbox   
 
 <!-- 
 * Links you used today (websites, videos, etc)
