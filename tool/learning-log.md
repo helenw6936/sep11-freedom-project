@@ -102,10 +102,16 @@
 * Next: learn about textures and code something with game object and geometry 
 
 ### 12/7/2026
+* Pushing textures and game object & geometry later
 * Hitbox
    * what is hitbox? interactive hit area
    * how is it useful? tennis racket in contact with the ball
-   * https://phaser.io/oss/examples/v4.3.0/physics/arcade/view/circular-vs-trimmed-box-hitbox   
+   * https://phaser.io/oss/examples/v4.3.0/physics/arcade/view/circular-vs-trimmed-box-hitbox
+   * does arcade physics hitbox have any difference?
+   * https://phaser.discourse.group/t/changing-hitbox-size-and-position/14126
+   * what is gravity in the context of phaser hitbox?
+   * body.setSize(), setCircle(), body.setOffset()
+   * https://www.youtube.com/watch?v=7rcw_9Bqso0 
 
 <!-- 
 * Links you used today (websites, videos, etc)
