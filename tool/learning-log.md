@@ -111,7 +111,12 @@
    * https://phaser.discourse.group/t/changing-hitbox-size-and-position/14126
    * what is gravity in the context of phaser hitbox?
    * body.setSize(), setCircle(), body.setOffset()
-   * https://www.youtube.com/watch?v=7rcw_9Bqso0 
+   * https://www.youtube.com/watch?v=7rcw_9Bqso0
+* Rotating hitbox?
+   * https://phaser.discourse.group/t/rotating-hitboxes/15445
+   * how to rotate hitbox?
+   * is it relavant to phaser?
+* Next: add game object, geometry, texture, and hitbox 
 
 <!-- 
 * Links you used today (websites, videos, etc)
