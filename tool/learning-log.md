@@ -4,8 +4,6 @@
 
 ## Project: **Tennis game where balls play with players heads instead**
 
----
-
 ### 10/21/26:
 * Three.js
 * https://threejs.org/ 
@@ -67,47 +65,63 @@
     * Find another one since making changes to it is confusing
 
 ### 11/25/2026
-
-    * Finished controlling players with keyboard tutorial
-    * Finished controlling players with keyboard tutorial
-    * Found another to help: 
-        * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
-        * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
-    * Stardust
-        * gives the game a purpose
-        * allows players to collect stars as part of the objective
-    * SCORE!! (important to keep tennis game score)
-        * https://youtu.be/iDUlXSnk_-g?si=wu7sQfR6wehtqRWM (fairly simple)
-        * Can there be two scores at once?
-        * How to make two scores at once? 
-        * https://youtu.be/FtzxZF_Gjjg?si=hfFJZywE9GHl6uDo
-        * What is high score?
-    * Next: Geometry & game object 
-        * https://docs.phaser.io/phaser/concepts/gameobjects
-        * https://docs.phaser.io/phaser/concepts/geometry
-        * What is game object? 
+* Finished controlling players with keyboard tutorial
+* Finished controlling players with keyboard tutorial
+* Found another to help: 
+  * https://phaser.io/oss/examples/v4.1.0/games/firstgame/view/part7 
+  * https://generalistprogrammer.com/tutorials/phaser-input-keyboard-mouse-touch-gamepad 
+* Stardust
+  * gives the game a purpose
+  * allows players to collect stars as part of the objective
+* SCORE!! (important to keep tennis game score)
+  * https://youtu.be/iDUlXSnk_-g?si=wu7sQfR6wehtqRWM (fairly simple)
+  * Can there be two scores at once?
+  * How to make two scores at once? 
+  * https://youtu.be/FtzxZF_Gjjg?si=hfFJZywE9GHl6uDo
+  * What is high score?
+* Next: Geometry & game object 
+  * https://docs.phaser.io/phaser/concepts/gameobjects
+  * https://docs.phaser.io/phaser/concepts/geometry
+  * What is game object? 
 
 ### 11/30/2026
-
-    * Game object 
-        * (already existing sprites)
-        * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
-        * add to scene : add sprite to override
-        * removed from scene : removes sprite to override
-        * both are handlers (a placeholder name for a function that is writen that will automatically run whenever that specific event happens.)
-    * Geometry
-        * does everything have to start with circles?
-        * can I make other shapes?
-        * is geometry a different category from creating shapes?
-        * how to merge geometry and shapes!!
-        * https://phaser.io/packs/geometry
-        * x y, radius
-        * useful features: points along, crossings & overlaps, transforms, constant-speed curve
-    * Next: learn about textures and code something with game object and geometry 
+* Game object
+  * (already existing sprites)
+  * https://youtu.be/XdUrAfgy5sg?si=bSwi3M6FlAj71EXO
+  * add to scene : add sprite to override
+  * removed from scene : removes sprite to override
+  * both are handlers (a placeholder name for a function that is writen that will automatically run whenever that specific event happens.)
+* Geometry
+  * does everything have to start with circles?
+  * can I make other shapes?
+  * is geometry a different category from creating shapes?
+  * how to merge geometry and shapes!!
+  * https://phaser.io/packs/geometry
+  * x y, radius
+  * useful features: points along, crossings & overlaps, transforms, constant-speed curve
+* Next: learn about textures and code something with game object and geometry 
 
 ### 12/7/2026
+<<<<<<< HEAD
 
     * Hitbox 
+=======
+* Pushing textures and game object & geometry later
+* Hitbox
+   * what is hitbox? interactive hit area
+   * how is it useful? tennis racket in contact with the ball
+   * https://phaser.io/oss/examples/v4.3.0/physics/arcade/view/circular-vs-trimmed-box-hitbox
+   * does arcade physics hitbox have any difference?
+   * https://phaser.discourse.group/t/changing-hitbox-size-and-position/14126
+   * what is gravity in the context of phaser hitbox?
+   * body.setSize(), setCircle(), body.setOffset()
+   * https://www.youtube.com/watch?v=7rcw_9Bqso0
+* Rotating hitbox?
+   * https://phaser.discourse.group/t/rotating-hitboxes/15445
+   * how to rotate hitbox?
+   * is it relavant to phaser?
+* Next: add game object, geometry, texture, and hitbox 
+>>>>>>> 72a6bb4a9465fe1b04edf074dd91f1d51589c980
 
 <!-- 
 * Links you used today (websites, videos, etc)

@@ -48,6 +48,7 @@ How I learned attention to detail from this project is because of the considerat
 ## Organization
 Without proper organization in my code using indentations or line spacing, I would be confused throughout my project and if there is an error it would be really hard to resolve, even when I am on an IDE like this. Because of an error I would have to look into the console and possibly create more errors along the way. Being able to structure my code correctly is something that is similar to attention to detail, making me improve on both skills while looking and coding.
 
+
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
