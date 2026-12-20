@@ -3,7 +3,7 @@
 
 ## Content 
 
-After choosing my tool and learning about it in class through work days and freedom mondays, I learned more about my tool on concepts of how to correctly place my code and what each function of the phaser skeleton does. After researching Phaser documentation, I was able to drag the code onto my `phaser.html` coding space and test it out through `http-server`. Things that I tried implementing into the syntax were cursor movements and it developed into a game where phaser gravity came into play. At first, I realized that in my `create files`, my images were static, so the phaser gravity had no effect on them. After a while, I realized that I had to use `this.physics.add.sprite()` from Phaser in order to actually apply gravity to my sprites. Being able to have movement and bounce on my sprites now, I created a game where you utitilize movement to collect the stars and avoid the bombs. I also added a scoreboard on top of the screen to keep track of how many stars I've collected. 
+After choosing my tool and learning about it in class through work days and freedom mondays, I learned more about my tool on concepts of how to correctly place my code and what each function of the phaser skeleton does. After researching Phaser documentation, I was able to drag the code onto my `phaser.html` coding space and test it out through `http-server`. Things that I tried was adding codes into the syntax were cursor movements and it developed into a game where phaser gravity came into play. At first, I realized that in my `create files`, my images were static, so the phaser gravity had no effect on them. After a while, I realized that I had to use `this.physics.add.sprite()` from Phaser in order to actually apply gravity to my sprites. Being able to have movement and bounce on my sprites now, I created a game where you utitilize movement to collect the stars and avoid the bombs. I also added a scoreboard on top of the screen to keep track of how many stars I've collected. 
 
 ```js
 function collectStar (player, star)
@@ -14,7 +14,7 @@ function collectStar (player, star)
     scoreText.setText('Score: ' + score);
 }
 ```
-In this code snippet, it shows the function of the scoreboard that is created alongside how the star disappears after coming into contact with the player sprite. This works in Phaser because Phaser 3 offers `disableBody(disableGameObject, hideGameObject)`, making both of the presets true make it so that it disappears.
+In this code snippet, it shows the function of the scoreboard that is created with how the star disappears after coming into contact with the player sprite. This works in Phaser because Phaser 3 offers `disableBody(disableGameObject, hideGameObject)`, making both of the presets true makes it so that it disappears.
 
 ```js
 function hitBomb (player, bomb)
