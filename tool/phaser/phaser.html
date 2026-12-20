@@ -11,10 +11,17 @@
   </head>
   <body>
     <script>
-      var config = {
+    var config = {
     type: Phaser.AUTO,
     width: 800,
     height: 600,
+    physics: {
+        default: 'arcade',
+        arcade: {
+            gravity: { y: 300 },
+            debug: false
+        }
+    },
     scene: {
         preload: preload,
         create: create,
@@ -22,83 +29,101 @@
     }
 };
 
+var player;
+var stars;
+var bombs;
+var cursors;
+var score = 0;
+var scoreText;
+
 var game = new Phaser.Game(config);
 
 function preload ()
 {
-      this.load.image('sky', 'assets/sky.png');
-    this.load.image('bomb', 'assets/bomb.png'); 
+    this.load.image('sky', 'assets/sky.png');
+    this.load.image('star', 'assets/star.png');
+    this.load.image('bomb', 'assets/bomb.png');
+    this.load.spritesheet('dude', 'assets/dude.png', { frameWidth: 32, frameHeight: 48 });
 }
 
 function create ()
 {
-      this.add.image(400, 300, 'sky');
-    this.add.image(400, 300, 'bomb');
+    this.add.image(400, 300, 'sky');
+
+    // Player setup
+    player = this.physics.add.sprite(400, 300, 'dude');
+    player.setBounce(0.2);
+    player.setCollideWorldBounds(true);
+
+    // Controls
+    cursors = this.input.keyboard.createCursorKeys();
+
+    // Collectible stars
+    stars = this.physics.add.group({
+        key: 'star',
+        repeat: 11,
+        setXY: { x: 12, y: 0, stepX: 70 }
+    });
+
+    stars.children.iterate(function (child) {
+        child.setBounceY(Phaser.Math.FloatBetween(0.4, 0.8));
+        child.setCollideWorldBounds(true);
+    });
+
+    // Bouncing bombs
+    bombs = this.physics.add.group({
+        key: 'bomb',
+        repeat: 3,
+        setXY: { x: 100, y: 0, stepX: 180 }
+    });
+
+    bombs.children.iterate(function (child) {
+        child.setBounce(1);
+        child.setCollideWorldBounds(true);
+        child.setVelocity(Phaser.Math.Between(-200, 200), 20);
+    });
+
+    // Score UI
+    scoreText = this.add.text(16, 16, 'Score: 0', { fontSize: '32px', fill: '#000' });
+
+    // Collisions & Overlaps
+    this.physics.add.overlap(player, stars, collectStar, null, this);
+    this.physics.add.collider(player, bombs, hitBomb, null, this);
 }
 
 function update ()
 {
+    if (cursors.left.isDown)
+    {
+        player.setVelocityX(-160);
+    }
+    else if (cursors.right.isDown)
+    {
+        player.setVelocityX(160);
+    }
+    else
+    {
+        player.setVelocityX(0);
+    }
+
+    if (cursors.up.isDown && player.body.blocked.down)
+    {
+        player.setVelocityY(-330);
+    }
 }
 
-player = this.physics.add.sprite(100, 450, 'guy');
-
-player.setBounce(0.2);
-player.setCollideWorldBounds(true);
-
-this.anims.create({
-    key: 'left',
-    frames: this.anims.generateFrameNumbers('dude', { start: 3, end: 4 }),
-    frameRate: 10,
-    repeat: -1
-});
-
-cursors = this.input.keyboard.createCursorKeys();
-
-if (cursors.left.isDown)
+function collectStar (player, star)
 {
-    player.setVelocityX(-160);
+    star.disableBody(true, true);
 
-    player.anims.play('left', true);
-}
-else if (cursors.right.isDown)
-{
-    player.setVelocityX(160);
-
-    player.anims.play('right', true);
-}
-else
-{
-    player.setVelocityX(0);
-
-    player.anims.play('turn');
-}
-
-if (cursors.up.isDown && player.body.touching.down)
-{
-    player.setVelocityY(-330);
-}
-
-bombs = this.physics.add.group({
-    key: 'bombs',
-    repeat: 11,
-    setXY: { x: 12, y: 0, stepX: 70 }
-});
-
-bombs.children.iterate(function (child) {
-
-    child.setBounceY(Phaser.Math.FloatBetween(0.4, 0.8));
-
-});
-
-var score = 0;
-var scoreText;
-scoreText = this.add.text(6, 6, 'score: 50', { fontSize: '32px', fill: '#000' });
-function collectStar (player, bombs)
-{
-    bombs.disableBody(true, true);
-
-    score += 15;
+    score += 10;
     scoreText.setText('Score: ' + score);
+}
+
+function hitBomb (player, bomb)
+{
+    this.physics.pause();
+    player.setTint(0xff0000);
 }
     </script>
   </body>

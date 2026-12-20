@@ -107,7 +107,7 @@
 
 ### 12/7/2026
 
-    * Hitbox
+    * Hitbox 
 
 <!-- 
 * Links you used today (websites, videos, etc)
