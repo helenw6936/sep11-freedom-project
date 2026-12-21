@@ -31,7 +31,7 @@ this.physics.add.collider(player, bombs, hitBomb, null, this);
 ```
 This is the final code that makes the two above work. What this does is Phaser runs `collectStar` and `hitBomb` through the functions and as they come into contact, the bomb and the star disappears based on what the function does, either keeping score or freezing the entire game.
 
-My next steps on my freedom project and learning Phaser over the break is to get into deeper and harder code of Phaser, or to re learn the basics of Phaser for a deeper understanding of syntax and placement of code. By being able to develop basic skills in Phaser, I would know how to solve this unfamiliar javascript alongside being able to apply things I learned in SEP 11 into my code.
+My next steps on my freedom project and learning Phaser over the break is to create a sample score game against another opponent in relations to my freedom project tennis game, this can make me realize what more I need to learn to be able to create it but also what I already have learned that will benefit my project that I could use.
 
 ## Sources
 My main source of gathering information to learn more about Phaser is from [Phaser](https://phaser.io/) itself alongside the [Phaser documentations ](https://devdocs.io/phaser/), where I used the documentation to test out the code inside my IDE because I can see if my code actually works through `http-server`. In Phaser itself, the website gave me tricks that I could use to make my code easier to read and structure of my code in general.
